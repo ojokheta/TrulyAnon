@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TrulyAnon
 
-## Getting Started
+Anonymous text Q&A and short pitch-shifted voice notes. Built from the MVP spec for Nigerian Gen Z / millennial youth, with 9:16 story export for WhatsApp Status and Instagram Stories.
 
-First, run the development server:
+## Run locally
 
 ```bash
+cp .env.example .env
+npx prisma migrate dev --name init
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000), claim a handle, then share `http://localhost:3000/{handle}`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## MVP surface
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Unique handle + custom prompt + link on/off
+- Anonymous text (280 chars) and 15s voice notes
+- Client-side filters: Pidgin Robot, Party Pitch, Cyber-Bros, Low-Pass Trap, Ghost, Deep Baritone, High Pitch, Telephone/Lo-Fi
+- Inbox, reply, report, archive
+- 1080×1920 PNG + short story clip export
+- English + Pidgin toxicity screen
+- Optional hints (OS, broad region, network class, time window)
